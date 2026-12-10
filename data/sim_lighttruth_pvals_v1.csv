@@ -1,0 +1,4 @@
+target,truth,R,obs_d_st_ln,obs_d_st_exp,p_d_st_ln,p_d_st_exp,med_d_st_ln,verdict,med_d_st_exp
+J0537-6910,ln,40,-6.94,-40.08,0.05,0.0,2.66,vs ln: p≈0.05 边际; vs exp: p≈0.000 决定性,
+J0835-4510,ln,50,-10.12,-2.32,0.0,0.36,1.04,拒 ln (p<0.02); 与 exp 不可区分,
+J0835-4510,exp,50,-10.12,-2.32,0.1,0.06,,exp-真相下 Δ(st-exp) 中位 +2.8 (2Δk 惩罚显现); -2.3 差距边际,2.8
